@@ -1,4 +1,5 @@
 window.STERNI_DAILY_JOKES = {
+  "2026-11-29": "Beim Angeln klingelt das Handy. „Wo bleibst du?“, fragt seine Frau. „Ich kämpfe gerade mit einem richtig großen Brocken!“ – „Dann mach den Reißverschluss von der Jacke auf, bevor du dich wieder mit dem Klappstuhl ins Auto setzt.“",
   "2026-11-24": "„Warum wirfst du deinen Köder immer direkt neben die Boje?“ – „Der Verkäufer sagte, ich soll auffällige Stellen suchen.“ – „Das ist keine Boje. Das ist seit einer Stunde meine Pose.“ – „Dann sag deinem Fisch endlich, er soll Platz machen!“",
   "2026-11-23": "„Warum hast du einen Spiegel im Angelkoffer?“ – „Falls ich wieder nichts fange, kann ich wenigstens sehen, wer schuld ist.“ – „Und, hilft das?“ – „Ja. Seitdem beschimpfe ich nicht mehr das Wetter.“",
   "2026-11-21": "„Warum hast du auf deinem Angelkoffer ein Zahlenschloss?“ – „Damit keiner meine Geheimköder klaut.“ – „Und warum sitzt du seit einer Stunde davor?“ – „Die Kombination war das Datum meines letzten großen Fangs. Jetzt streiten wir, ob das noch vierstellig war.“",
