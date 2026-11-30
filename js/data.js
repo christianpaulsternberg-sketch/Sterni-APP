@@ -1,4 +1,5 @@
 window.STERNI_DAILY_JOKES = {
+  "2026-11-30": "„Ich habe meinen Angelplatz jetzt mit einem Bewegungsmelder gesichert.“ – „Gegen Diebe?“ – „Nein, gegen Einschlafen.“ – „Funktioniert das?“ – „Prima. Bei jeder Ente stehe ich mit dem Kescher im Wasser.“",
   "2026-11-29": "Beim Angeln klingelt das Handy. „Wo bleibst du?“, fragt seine Frau. „Ich kämpfe gerade mit einem richtig großen Brocken!“ – „Dann mach den Reißverschluss von der Jacke auf, bevor du dich wieder mit dem Klappstuhl ins Auto setzt.“",
   "2026-11-24": "„Warum wirfst du deinen Köder immer direkt neben die Boje?“ – „Der Verkäufer sagte, ich soll auffällige Stellen suchen.“ – „Das ist keine Boje. Das ist seit einer Stunde meine Pose.“ – „Dann sag deinem Fisch endlich, er soll Platz machen!“",
   "2026-11-23": "„Warum hast du einen Spiegel im Angelkoffer?“ – „Falls ich wieder nichts fange, kann ich wenigstens sehen, wer schuld ist.“ – „Und, hilft das?“ – „Ja. Seitdem beschimpfe ich nicht mehr das Wetter.“",
