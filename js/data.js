@@ -1,4 +1,5 @@
 window.STERNI_DAILY_JOKES = {
+  "2026-12-02": "Uwe kommt nach dem Angeln klatschnass nach Hause. „Bist du in den See gefallen?“ – „Nein, ich habe einen Hecht zurückgesetzt.“ – „Und dafür steigst du ins Wasser?“ – „Der Hecht nicht. Aber er hatte noch meine Zange im Maul.“",
   "2026-12-01": "Am See packt Uwe einen Adventskalender aus. „Seit wann nimmst du den zum Angeln mit?“ – „Meine Frau sagt, ich darf jeden Tag nur ein Türchen öffnen.“ – „Und?“ – „Ich bin schon beim vierundzwanzigsten. Ich suche den Angelschein, den sie mir weggenommen hat.“",
   "2026-11-30": "„Ich habe meinen Angelplatz jetzt mit einem Bewegungsmelder gesichert.“ – „Gegen Diebe?“ – „Nein, gegen Einschlafen.“ – „Funktioniert das?“ – „Prima. Bei jeder Ente stehe ich mit dem Kescher im Wasser.“",
   "2026-11-29": "Beim Angeln klingelt das Handy. „Wo bleibst du?“, fragt seine Frau. „Ich kämpfe gerade mit einem richtig großen Brocken!“ – „Dann mach den Reißverschluss von der Jacke auf, bevor du dich wieder mit dem Klappstuhl ins Auto setzt.“",
