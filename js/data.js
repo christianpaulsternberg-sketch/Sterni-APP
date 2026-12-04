@@ -1,4 +1,5 @@
 window.STERNI_DAILY_JOKES = {
+  "2026-12-04": "Uwe sitzt beim Angeln auf einem nagelneuen Klappstuhl. „Den habe ich beim Preisausschreiben gewonnen!“ – „Was musstest du dafür wissen?“ – „Wie viele Angelruten ich besitze.“ – „Das ist doch einfach!“ – „Nicht, wenn deine Frau die Antwortkarte zur Post bringt.“",
   "2026-12-03": "Beim Vereinsangeln zieht Uwe plötzlich einen Gummistiefel aus dem Wasser. Sein Kumpel lacht: „Na, den kannst du wenigstens mit nach Hause nehmen!“ Uwe wirft ihn zurück. „Bist du verrückt? Wenn meine Frau den sieht, muss ich morgen den zweiten holen.“",
   "2026-12-02": "Uwe kommt nach dem Angeln klatschnass nach Hause. „Bist du in den See gefallen?“ – „Nein, ich habe einen Hecht zurückgesetzt.“ – „Und dafür steigst du ins Wasser?“ – „Der Hecht nicht. Aber er hatte noch meine Zange im Maul.“",
   "2026-12-01": "Am See packt Uwe einen Adventskalender aus. „Seit wann nimmst du den zum Angeln mit?“ – „Meine Frau sagt, ich darf jeden Tag nur ein Türchen öffnen.“ – „Und?“ – „Ich bin schon beim vierundzwanzigsten. Ich suche den Angelschein, den sie mir weggenommen hat.“",
