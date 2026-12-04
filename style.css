@@ -1531,6 +1531,24 @@ details[open] > summary::after {
 @media (max-width:700px) {
   .knot-step-grid { grid-template-columns:1fr; }
 }
+/* Palomarknoten: kompakte Übersicht zur interaktiven Anleitung */
+#view-knoten .palomar-overview { margin:1rem 0; padding:clamp(.8rem,2.5vw,1.3rem); color:#eaf6ff; background:#0b2237; border:1px solid #2f6d9f; border-radius:1rem; }
+#view-knoten .palomar-overview-heading { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:.3rem 1rem; margin-bottom:.8rem; }
+#view-knoten .palomar-overview-heading h3 { margin:.15rem 0; font-size:1.25rem; }
+#view-knoten .palomar-overview-heading p { margin:.15rem 0; color:#bcd8e9; }
+#view-knoten .palomar-overview-steps { list-style:none; margin:0; padding:0; display:grid; gap:.55rem; }
+#view-knoten .palomar-overview-step { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); align-items:center; gap:.5rem; border:1px solid #244e6b; border-radius:.7rem; background:#081a2b; padding:.65rem; }
+#view-knoten .palomar-overview-copy { display:flex; align-items:flex-start; gap:.65rem; min-width:0; }
+#view-knoten .palomar-overview-number { display:grid; flex:none; place-items:center; width:2rem; height:2rem; border-radius:.45rem; color:white; background:#126ca5; font-weight:800; }
+#view-knoten .palomar-overview-copy h3 { margin:0 0 .25rem; font-size:1rem; }
+#view-knoten .palomar-overview-copy p { margin:0; color:#c7dfed; font-size:.9rem; line-height:1.4; }
+#view-knoten .palomar-overview-step svg { display:block; width:100%; height:auto; border-radius:.5rem; background:#081322; }
+#view-knoten .palomar-overview-step .ka-work,#view-knoten .palomar-overview-step .ka-arrow { animation:none; }
+#view-knoten .palomar-overview-legend { display:flex; flex-wrap:wrap; gap:.35rem 1rem; margin:.8rem 0 0; color:#c7dfed; font-size:.85rem; }
+#view-knoten .palomar-overview-legend span:first-child { color:#38bdf8; }
+#view-knoten .palomar-overview-legend span:nth-child(2) { color:#fb923c; }
+@media (max-width:600px) { #view-knoten .palomar-overview-step { grid-template-columns:1fr; } #view-knoten .palomar-overview-step svg { max-height:190px; } }
+
 /* Einheitliche Knoten-Animations-Engine */
 #view-knoten .knot-animator { margin:1rem 0; padding:clamp(.75rem,3vw,1.2rem); border:1px solid #2f6d9f; border-radius:1rem; background:radial-gradient(circle at 85% 5%,#164f80 0,#0b2644 43%,#071b31 100%); box-shadow:0 12px 30px rgba(2,15,29,.35),inset 0 1px rgba(255,255,255,.12); color:#eef8ff; }
 #view-knoten .knot-animator-top { display:flex; justify-content:space-between; align-items:center; gap:.7rem; margin-bottom:.7rem; color:#8fd1ff; font-size:.76rem; font-weight:800; letter-spacing:.1em; }

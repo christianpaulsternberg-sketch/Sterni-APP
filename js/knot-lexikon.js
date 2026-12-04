@@ -537,6 +537,28 @@
     return `${defs}${body}`;
   }
 
+  function palomarOverview(knot) {
+    const steps = knot.steps.map((step, index) => {
+      const [heading, ...description] = step.split(':');
+      const uniqueDrawing = drawing(knot, index)
+        .replaceAll('ka-arrow-head', `palomar-arrow-${index}`)
+        .replaceAll('ka-metal-grad', `palomar-metal-${index}`);
+      return `<li class="palomar-overview-step">` +
+        `<div class="palomar-overview-copy"><span class="palomar-overview-number">${index + 1}</span>` +
+        `<div><h3>${esc(heading)}</h3><p>${esc(description.join(':').trim())}</p></div></div>` +
+        `<svg viewBox="0 55 600 230" role="img" aria-label="${esc(`Palomarknoten, Schritt ${index + 1}: ${heading}`)}">${uniqueDrawing}</svg>` +
+        `</li>`;
+    }).join('');
+
+    return `<section class="palomar-overview" aria-labelledby="palomar-overview-heading">` +
+      `<div class="palomar-overview-heading"><div><p class="eyebrow">ANGELKNOTEN · SCHRITT FÜR SCHRITT</p>` +
+      `<h3 id="palomar-overview-heading">Palomarknoten auf einen Blick</h3></div>` +
+      `<p>Für Haken, Wirbel und Snaps</p></div>` +
+      `<ol class="palomar-overview-steps">${steps}</ol>` +
+      `<p class="palomar-overview-legend"><span>● Blau · Hauptschnur</span><span>● Orange · Arbeitsende</span><span>↗ Pfeil · Bewegungsrichtung</span></p>` +
+      `</section>`;
+  }
+
   function player(knot) {
     return `<section class="knot-animator" aria-label="${esc(knot.name)} Schritt-für-Schritt-Anleitung">` +
       `<div class="knot-animator-top">` +
@@ -701,6 +723,7 @@
           `<h2>${esc(knot.name)}</h2>` +
           `<p>${esc(knot.use)}</p>` +
         `</header>` +
+        `${knot.name === 'Palomarknoten' ? palomarOverview(knot) : ''}` +
         `${player(knot)}` +
         `<section class="knot-facts" aria-label="Knoten-Steckbrief">` +
           `<div><b>EINSATZZWECK</b><span>${esc(knot.use)}</span></div>` +
