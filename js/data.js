@@ -1,4 +1,5 @@
 window.STERNI_DAILY_JOKES = {
+  "2026-12-06": "Zum Nikolaus findet Uwe einen nagelneuen Blinker im Stiefel. „Endlich weißt du, was ich mir wünsche!“, sagt er zu seiner Frau. Sie grinst: „Der ist von mir. Der Zettel ist vom Nikolaus.“ Uwe liest: „Den nächsten Wunsch bitte ohne Bestellnummer und drei Erinnerungsmails.“",
   "2026-12-05": "Zwei Angler sitzen am See. „Mein Arzt hat gesagt, ich soll mich mehr bewegen.“ – „Und was machst du jetzt?“ – „Ich stelle das Bier drei Meter vom Stuhl weg.“ – „Das hilft?“ – „Und wie. Seit heute Morgen hat mein Kumpel schon zweitausend Schritte.“",
   "2026-12-04": "Uwe sitzt beim Angeln auf einem nagelneuen Klappstuhl. „Den habe ich beim Preisausschreiben gewonnen!“ – „Was musstest du dafür wissen?“ – „Wie viele Angelruten ich besitze.“ – „Das ist doch einfach!“ – „Nicht, wenn deine Frau die Antwortkarte zur Post bringt.“",
   "2026-12-03": "Beim Vereinsangeln zieht Uwe plötzlich einen Gummistiefel aus dem Wasser. Sein Kumpel lacht: „Na, den kannst du wenigstens mit nach Hause nehmen!“ Uwe wirft ihn zurück. „Bist du verrückt? Wenn meine Frau den sieht, muss ich morgen den zweiten holen.“",
