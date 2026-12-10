@@ -723,8 +723,6 @@
           `<h2>${esc(knot.name)}</h2>` +
           `<p>${esc(knot.use)}</p>` +
         `</header>` +
-        `${knot.name === 'Palomarknoten' ? palomarOverview(knot) : ''}` +
-        `${player(knot)}` +
         `<section class="knot-facts" aria-label="Knoten-Steckbrief">` +
           `<div><b>EINSATZZWECK</b><span>${esc(knot.use)}</span></div>` +
           `<div><b>GEEIGNETE SCHNUR</b><span>${esc(knot.line)}</span></div>` +
@@ -738,7 +736,6 @@
         `</nav>` +
       `</article>`;
 
-    mount(root.querySelector('.knot-animator'), knot);
   }
 
   function route(hash = 'knoten') {
@@ -762,8 +759,8 @@
       `<div class="knot-breadcrumb"><a href="#start">Start</a><span>›</span><strong>Alle Kategorien</strong></div>` +
       `<header class="knot-hero">` +
         `<p class="eyebrow">STERNI-APP · ANGELKNOTEN-LEXIKON</p>` +
-        `<h1 id="knoten-heading">30 Angelknoten – Schritt für Schritt</h1>` +
-        `<p>Blau ist die stehende Hauptschnur, Orange das geführte Arbeitsende. Jeder Knoten wird interaktiv im Animated-Knots-Stil animiert.</p>` +
+        `<h1 id="knoten-heading">30 Angelknoten im Überblick</h1>` +
+        `<p>Wähle eine Kategorie und anschließend einen Knoten. Jede Karte zeigt Einsatzzweck, geeignete Schnur, Tragkraft und einen Praxis-Tipp.</p>` +
       `</header>` +
       `<div class="knot-card-grid knot-category-grid">${groups.map((g, i) => `<a class="knot-card knot-category-card" href="#knoten-kat-${i}"><span class="knot-card-icon">${g[1]}</span><span><strong>${g[0]}</strong><small>5 Angelknoten</small></span></a>`).join('')}</div>`;
   }
