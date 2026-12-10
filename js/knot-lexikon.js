@@ -723,6 +723,7 @@
           `<h2>${esc(knot.name)}</h2>` +
           `<p>${esc(knot.use)}</p>` +
         `</header>` +
+        `${knot.name === 'Palomarknoten' ? `<figure class="knot-reference-image"><img src="assets/knoten/palomarknoten-schrittfolge.png" alt="Palomarknoten: fünf Schritte vom Bilden der Schlaufe bis zum fertigen Knoten" width="1024" height="683"><figcaption>Palomarknoten – Schrittfolge</figcaption></figure>` : ''}` +
         `<section class="knot-facts" aria-label="Knoten-Steckbrief">` +
           `<div><b>EINSATZZWECK</b><span>${esc(knot.use)}</span></div>` +
           `<div><b>GEEIGNETE SCHNUR</b><span>${esc(knot.line)}</span></div>` +

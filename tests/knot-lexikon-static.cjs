@@ -13,6 +13,8 @@ assert.equal((source.match(/\['(?:Grundknoten|Haken & Köder|Schnüre verbinden|
   'Die sechs Knotenkategorien müssen erhalten bleiben');
 assert.match(source, /<strong>\$\{esc\(k\.name\)\}<\/strong><small>\$\{esc\(k\.use\)\}<\/small>/,
   'Karten müssen Knotennamen und Einsatzzweck enthalten');
+assert.match(detail, /palomarknoten-schrittfolge\.png/,
+  'Das gelieferte Bild muss beim Palomarknoten angezeigt werden');
 assert.doesNotMatch(detail, /palomarOverview\(knot\)|player\(knot\)|mount\(/,
   'Die Detailansicht darf keine Abspielvorschau oder Schrittbilder einbinden');
 
