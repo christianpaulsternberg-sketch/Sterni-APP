@@ -14,7 +14,7 @@
  * WICHTIG: Bei jeder Veröffentlichung APP_VERSION erhöhen (und version.json anpassen).
  * Dadurch ändert sich diese Datei, der Browser erkennt die neue Version automatisch.
  */
-const APP_VERSION = '1.0.19';
+const APP_VERSION = '1.0.20';
 const CACHE_NAME = `sterni-app-${APP_VERSION}`;
 const CACHE_PREFIX = 'sterni-app-';
 const NETWORK_TIMEOUT_MS = 6000;
@@ -44,7 +44,8 @@ const PRECACHE_ASSETS = [
   './js/maps.js',
   './js/knot-lexikon.js',
   './assets/knoten/palomarknoten-schrittfolge.png',
-  './assets/knoten/palomarknoten-schrittfolge.png',
+  './assets/knoten/clinchknoten.jpg',
+  './assets/knoten/grinner-knoten.jpg',
   './js/app.js',
   './js/app-update.js',
   './js/visitor-tracker.js',

@@ -12,7 +12,7 @@
   };
 
   const groups = [
-    ['Grundknoten', '◉', 'Öhrhaken, Wirbel und Snaps', 'Monofil, Fluorocarbon, Geflochtene', '90–95 %', 'Vor dem Festziehen immer gründlich anfeuchten.', 'eye', ['Palomarknoten', 'Verbesserter Clinchknoten', 'Grinnerknoten (Uni)', 'Trilene-Knoten', 'Schlaufenknoten']],
+    ['Grundknoten', '◉', 'Öhrhaken, Wirbel und Snaps', 'Monofil, Fluorocarbon, Geflochtene', '90–95 %', 'Vor dem Festziehen immer gründlich anfeuchten.', 'eye', ['Palomarknoten', 'Clinchknoten', 'Grinnerknoten (Uni)']],
     ['Haken & Köder', '⌁', 'Haken, Wobbler und Kunstköder', 'Monofil oder Fluorocarbon', '85–95 %', 'Der Köder braucht ausreichend freies Spiel für optimalen Lauf.', 'eye', ['Rapalaknoten', 'Snellknoten', 'Knotless Knot', 'Schlaufenknoten am Wobbler', 'Doppelter Clinch']],
     ['Schnüre verbinden', '∞', 'Hauptschnur und Vorfach verbinden', 'Mono, Fluorocarbon, Geflochtene', '80–95 %', 'Beide Schnüre beim Zuziehen gleichmäßig belasten.', 'join', ['Doppelter Grinner', 'Albrightknoten', 'Blutknoten', 'Doppelter Uni-Knoten', 'Chirurgenknoten']],
     ['Geflochtene & Vorfächer', '≋', 'Geflecht mit starkem Vorfach verbinden', 'Geflochtene mit Fluorocarbon', '85–95 %', 'Wicklungen eng, parallel und unter hoher Spannung legen.', 'braid', ['FG-Knoten', 'PR-Knoten', 'Mahin-Knoten', 'Yucatan-Knoten', 'Slim Beauty']],
@@ -705,15 +705,17 @@
   function category(index) {
     const group = groups[index];
     return `<div class="knot-breadcrumb"><a href="#start">Start</a><span>›</span><strong>Knoten</strong></div>` +
-      `<header class="knot-section-head"><a class="btn-outline btn-sm" href="#knoten">Alle Kategorien</a><h2>${group[0]} <span>(5)</span></h2></header>` +
+      `<header class="knot-section-head"><a class="btn-outline btn-sm" href="#knoten">Alle Kategorien</a><h2>${group[0]} <span>(${group[7].length})</span></h2></header>` +
       `<div class="knot-card-grid">${knots.filter(k => k.categoryIndex === index).map(k => `<a class="knot-card" href="#knoten-knot-${k.id}"><span class="knot-card-icon">${k.icon}</span><span><strong>${esc(k.name)}</strong><small>${esc(k.use)}</small></span></a>`).join('')}</div>`;
   }
 
   function detail(knot) {
     const root = document.getElementById('knot-view-content');
     const at = knots.indexOf(knot);
-    const previous = knots[(at + 29) % 30];
-    const next = knots[(at + 1) % 30];
+    const previous = knots[(at + knots.length - 1) % knots.length];
+    const next = knots[(at + 1) % knots.length];
+    const referenceImages = { 'Palomarknoten': 'palomarknoten-schrittfolge.png', 'Clinchknoten': 'clinchknoten.jpg', 'Grinnerknoten (Uni)': 'grinner-knoten.jpg' };
+    const referenceImage = referenceImages[knot.name];
 
     root.innerHTML =
       `<div class="knot-breadcrumb"><a href="#start">Start</a><span>›</span><a href="#knoten-kat-${knot.categoryIndex}">${esc(knot.category)}</a><span>›</span><strong>${esc(knot.name)}</strong></div>` +
@@ -723,7 +725,7 @@
           `<h2>${esc(knot.name)}</h2>` +
           `<p>${esc(knot.use)}</p>` +
         `</header>` +
-        `${knot.name === 'Palomarknoten' ? `<figure class="knot-reference-image"><img src="assets/knoten/palomarknoten-schrittfolge.png" alt="Palomarknoten: fünf Schritte vom Bilden der Schlaufe bis zum fertigen Knoten" width="1024" height="683"><figcaption>Palomarknoten – Schrittfolge</figcaption></figure>` : ''}` +
+        `${referenceImage ? `<figure class="knot-reference-image"><img src="assets/knoten/${referenceImage}" alt="${esc(knot.name)} – bebilderte Schrittfolge"><figcaption>${esc(knot.name)} – Schrittfolge</figcaption></figure>` : ''}` +
         `<section class="knot-facts" aria-label="Knoten-Steckbrief">` +
           `<div><b>EINSATZZWECK</b><span>${esc(knot.use)}</span></div>` +
           `<div><b>GEEIGNETE SCHNUR</b><span>${esc(knot.line)}</span></div>` +
@@ -760,10 +762,10 @@
       `<div class="knot-breadcrumb"><a href="#start">Start</a><span>›</span><strong>Alle Kategorien</strong></div>` +
       `<header class="knot-hero">` +
         `<p class="eyebrow">STERNI-APP · ANGELKNOTEN-LEXIKON</p>` +
-        `<h1 id="knoten-heading">30 Angelknoten im Überblick</h1>` +
+        `<h1 id="knoten-heading">${knots.length} Angelknoten im Überblick</h1>` +
         `<p>Wähle eine Kategorie und anschließend einen Knoten. Jede Karte zeigt Einsatzzweck, geeignete Schnur, Tragkraft und einen Praxis-Tipp.</p>` +
       `</header>` +
-      `<div class="knot-card-grid knot-category-grid">${groups.map((g, i) => `<a class="knot-card knot-category-card" href="#knoten-kat-${i}"><span class="knot-card-icon">${g[1]}</span><span><strong>${g[0]}</strong><small>5 Angelknoten</small></span></a>`).join('')}</div>`;
+      `<div class="knot-card-grid knot-category-grid">${groups.map((g, i) => `<a class="knot-card knot-category-card" href="#knoten-kat-${i}"><span class="knot-card-icon">${g[1]}</span><span><strong>${g[0]}</strong><small>${g[7].length} Angelknoten</small></span></a>`).join('')}</div>`;
   }
 
   let initialized = false;
