@@ -504,6 +504,38 @@
     ]
   };
 
+  // Einsatzangaben bewusst je Knoten; mehrdeutige Bezeichnungen bleiben gekennzeichnet.
+  const knotUses = {
+    'Palomarknoten': 'Befestigt Haken, Wirbel oder Köder mit Öse an der Angelschnur.',
+    'Clinchknoten': 'Befestigt monofile Schnur oder Fluorocarbon an Haken, Wirbel oder Köderöse.',
+    'Grinnerknoten (Uni)': 'Verbindet Angelschnur mit Haken, Wirbel oder Köderöse.',
+    'Rapalaknoten': 'Bildet eine feste Schlaufe an der Köderöse, damit ein Wobbler frei spielen kann.',
+    'Snellknoten': 'Bindet das Vorfach entlang des Hakenschenkels, etwa für Naturköderhaken.',
+    'Knotless Knot': 'Befestigt das Vorfach am Hakenschenkel und dient zum Binden einer Haarmontage.',
+    'Schlaufenknoten am Wobbler': 'Eine Schlaufenverbindung lässt den Wobbler an der Öse frei spielen; die genaue Knotenvariante ist hier nicht angegeben.',
+    'Doppelter Clinch': 'Soll Schnur an einer Haken- oder Wirbelöse befestigen; die genaue Variante ist unter diesem Namen nicht eindeutig.',
+    'Doppelter Grinner': 'Verbindet zwei Schnüre durch zwei gegeneinander gezogene Grinnerknoten.',
+    'Albrightknoten': 'Verbindet Schnüre unterschiedlicher Durchmesser, etwa Hauptschnur und kräftiges Vorfach.',
+    'Blutknoten': 'Verbindet zwei Schnüre ähnlichen Durchmessers, zum Beispiel Vorfachabschnitte.',
+    'Doppelter Uni-Knoten': 'Verbindet zwei Schnüre mit je einem Uni-Knoten; auch Doppelter Grinner genannt.',
+    'Chirurgenknoten': 'Verbindet zwei nebeneinandergelegte Schnur- oder Vorfachstücke.',
+    'FG-Knoten': 'Verbindet geflochtene Hauptschnur schlank mit einem Mono- oder Fluorocarbonvorfach.',
+    'PR-Knoten': 'Verbindet Geflecht mit einem kräftigen Vorfach; die Wicklungen werden häufig mit einem Bobbin gelegt.',
+    'Mahin-Knoten': 'Verbindet Geflecht mit monofiler Schnur oder einer stärkeren Schlagschnur.',
+    'Yucatan-Knoten': 'Verbindet eine doppelt gelegte Hauptschnur, etwa Geflecht, mit einem monofilen Vorfach.',
+    'Slim Beauty': 'Verbindet dünnere Hauptschnur mit einem stärkeren Vorfach, etwa beim Raub- oder Meeresangeln.',
+    'Doppelter Überhand-Schlaufenknoten': 'Bildet eine feste Endschlaufe, zum Beispiel für eine Schlaufe-in-Schlaufe-Verbindung.',
+    'Achterknoten': 'Kann eine Endschlaufe oder einen Stopper bilden; welche Achter-Variante gemeint ist, ist hier nicht eindeutig.',
+    'Springerschlaufe': 'Bildet eine seitliche Schlaufe in der Schnur für einen Seitenarm oder Beifänger.',
+    'Perfekte Schlaufe': 'Bildet eine feste Endschlaufe, beispielsweise zum Verbinden von Vorfächern.',
+    'Dropper-Loop': 'Bildet eine seitliche Schlaufe für einen Seitenarm oder zusätzlichen Haken.',
+    'Arborknoten': 'Befestigt die Angelschnur beziehungsweise das Backing an der Rollenspule.',
+    'Mümmelmannknoten': 'Der Einsatzzweck lässt sich unter dieser Bezeichnung derzeit nicht verlässlich zuordnen.',
+    'Centauri-Knoten': 'Befestigt eine monofile Schnur an einer Haken- oder Wirbelöse.',
+    'Pitzen-Knoten': 'Befestigt Angelschnur an der Öse eines Hakens oder einer Fliege.',
+    'Non-Slip Mono Loop': 'Bildet eine feste Schlaufe an einer Köder- oder Fliegenöse für freies Spiel.'
+  };
+
   const knots = groups.flatMap((group, categoryIndex) => group[7].map((name, knotIndex) => ({
     id: `${categoryIndex}-${knotIndex}`,
     categoryIndex,
@@ -511,7 +543,7 @@
     name,
     category: group[0],
     icon: group[1],
-    use: group[2],
+    use: knotUses[name],
     line: group[3],
     strength: group[4],
     tip: group[5],
