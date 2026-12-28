@@ -137,29 +137,28 @@ window.STERNI_APP = (() => {
       }
     });
 
-    const jokes = window.STERNI_DATA.ANGLERWITZE;
-    const todayKey = () => new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-    const todayJoke = () => window.STERNI_DAILY_JOKES?.[todayKey()] || jokes[jokeIdx];
-    const calendarDay = () => {
-      const now = new Date();
-      return Date.parse(todayKey() + "T00:00:00Z") / 86400000;
-    };
-    let jokeDay = calendarDay();
-    let jokeIdx = jokeDay % jokes.length;
     const jokeEl = document.getElementById("anglerwitz");
-    if (jokeEl) jokeEl.textContent = todayJoke();
-    document.addEventListener("visibilitychange", () => {
-      const day = calendarDay();
-      if (document.hidden || day === jokeDay) return;
-      jokeDay = day;
-      jokeIdx = day % jokes.length;
-      if (jokeEl) jokeEl.textContent = todayJoke();
-    });
-
-    document.getElementById("next-joke-btn")?.addEventListener("click", () => {
-      jokeIdx = (jokeIdx + 1) % jokes.length;
-      if (jokeEl) jokeEl.textContent = jokes[jokeIdx];
-    });
+    if (jokeEl && typeof window.STERNI_DATA.getDailyAnglerwitz !== "function") {
+      // Eine ältere Daten-Datei im PWA-Cache darf die übrige App nicht blockieren.
+      jokeEl.textContent = "Der Tageswitz wird nach dem App-Update angezeigt.";
+    } else if (jokeEl) {
+      let jokeTimer;
+      const refreshJoke = () => {
+        clearTimeout(jokeTimer);
+        const now = new Date();
+        const joke = window.STERNI_DATA.getDailyAnglerwitz(now);
+        if (jokeEl.textContent !== joke) jokeEl.textContent = joke;
+        // Auch bei geöffneter App wird um Mitternacht der neue Witz angezeigt.
+        const nextChange = window.STERNI_DATA.getNextAnglerwitzChange(now);
+        jokeTimer = setTimeout(refreshJoke, Math.max(1, nextChange - Date.now()));
+      };
+      refreshJoke();
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) refreshJoke();
+      });
+      window.addEventListener("pageshow", refreshJoke);
+      window.addEventListener("focus", refreshJoke);
+    }
 
     // Tile shortcuts
     document.getElementById("tile-weather-form")?.addEventListener("submit", (e) => {
